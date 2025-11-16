@@ -1,0 +1,16 @@
+{
+    "rudgns951": {
+        "active": true,
+        "expire": "5000-11-13",
+        "used": false,
+        "ip": null,
+        "last_seen": 0
+    },
+    "admin9999": {
+        "active": true,
+        "expire": "2026-02-28",
+        "used": false,
+        "ip": null,
+        "last_seen": 0
+    }
+}
